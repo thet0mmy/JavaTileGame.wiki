@@ -1,0 +1,1 @@
+The Water Tile is used to make lakes, seas, oceans or rivers. It has collisions (you can't walk over it) and it is usually combined with Sand. 
