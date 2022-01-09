@@ -1,0 +1,1 @@
+The Grass Tile is a very basic tile in the game. Most maps start out with a fully grass tilemap and usually it's used as a base tile to replace your building mistakes. It doesn't have any collisions and it's just there as a filler for the most part.
